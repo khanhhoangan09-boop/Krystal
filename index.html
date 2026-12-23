@@ -1,0 +1,458 @@
+KRYSTAL/
+│
+├── index.html
+├── krystal.html
+├── about.html
+├── gallery.html
+├── journal.html
+├── contact.html
+├── style.css
+└── script.js
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="KRYSTAL - A bold fashion editorial for young women.">
+    <title>KRYSTAL | Fashion Magazine</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <a href="krystal.html" class="logo">KRYSTAL<span>.</span></a>
+
+    <nav>
+        <a href="krystal.html">HOME</a>
+        <a href="about.html">ABOUT</a>
+        <a href="gallery.html">GALLERY</a>
+        <a href="journal.html">JOURNAL</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-text">
+        <p class="small-title">THE NEW ERA OF FASHION · ISSUE 001</p>
+
+        <h1>
+            DRESS LIKE<br>
+            <span>THE PLOT TWIST.</span>
+        </h1>
+
+        <p class="description">
+            Fashion is power. Attitude is everything.
+            Discover a world of bold women, dramatic outfits
+            and unapologetic self-expression.
+        </p>
+
+        <a href="journal.html" class="button">
+            EXPLORE THE WORLD →
+        </a>
+    </div>
+
+    <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=1000&q=85"
+        alt="Young woman in dramatic high fashion editorial outfit">
+    </div>
+
+</section>
+
+<section class="intro">
+    <p>NOT HERE TO FOLLOW THE RULES.</p>
+    <h2>HERE TO <span>REWRITE</span> THEM.</h2>
+</section>
+
+<section class="categories">
+
+    <h2>THE KRYSTAL UNIVERSE</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85" alt="Street fashion editorial">
+            <h3>Y2K REBELLION</h3>
+            <p>Retro energy. Modern attitude.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=700&q=85" alt="High fashion model">
+            <h3>VILLAINESS ERA</h3>
+            <p>Elegance with a dangerous edge.</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85" alt="Fashion outfit inspiration">
+            <h3>GRUNGE GLAM</h3>
+            <p>Messy, bold and effortlessly cool.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="quote">
+    <h2>"I don't dress to impress.<br>I dress to <span>intimidate.</span>"</h2>
+</section>
+
+<section class="newsletter">
+    <h2>JOIN THE INNER CIRCLE.</h2>
+    <p>Fashion news, inspiration and exclusive editorial stories.</p>
+
+    <form onsubmit="subscribe(event)">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">SUBSCRIBE</button>
+    </form>
+    <p id="message"></p>
+</section>
+
+<footer>
+    <h2>KRYSTAL<span>.</span></h2>
+    <p>FASHION IS POWER. ATTITUDE IS EVERYTHING.</p>
+    <p>© 2026 KRYSTAL FASHION EDITORIAL</p>
+</footer>
+
+</body>
+</html>
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=DM+Sans:wght@400;500;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f0ede8;
+    color: #111;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* NAVIGATION */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 7%;
+    background: #111;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 4px;
+}
+
+.logo span, footer span {
+    color: #d71932;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #e21b36;
+}
+
+/* HERO */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    padding: 80px 8%;
+    gap: 50px;
+    min-height: 650px;
+}
+
+.small-title {
+    color: #d71932;
+    letter-spacing: 3px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 75px);
+    line-height: 1.05;
+    margin: 25px 0;
+    font-weight: 900;
+}
+
+.hero h1 span {
+    color: #d71932;
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+}
+
+.description {
+    color: #555;
+    max-width: 450px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #d71932;
+    color: white;
+    text-decoration: none;
+    padding: 16px 25px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: black;
+    transform: translateY(-5px);
+}
+
+.hero-image img {
+    width: 100%;
+    height: 530px;
+    object-fit: cover;
+    border: 8px solid black;
+    box-shadow: 15px 15px #d71932;
+    animation: appear 1.2s ease;
+}
+
+/* INTRO */
+
+.intro {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.intro p {
+    letter-spacing: 4px;
+    font-size: 12px;
+}
+
+.intro h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 55px);
+    margin-top: 20px;
+}
+
+.intro span {
+    color: #e21b36;
+}
+
+/* CATEGORIES */
+
+.categories {
+    padding: 90px 8%;
+}
+
+.categories h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.card {
+    transition: .4s;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    filter: grayscale(35%);
+    transition: .5s;
+}
+
+.card:hover img {
+    filter: grayscale(0%);
+    transform: scale(1.03);
+}
+
+.card h3 {
+    margin-top: 18px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #777;
+    margin-top: 8px;
+}
+
+/* QUOTE */
+
+.quote {
+    background: #d71932;
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.quote h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 55px);
+}
+
+.quote span {
+    color: black;
+    font-style: italic;
+}
+
+/* NEWSLETTER */
+
+.newsletter {
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.newsletter h2 {
+    font-size: 35px;
+    font-family: 'Playfair Display', serif;
+}
+
+.newsletter p {
+    margin: 15px 0;
+    color: #666;
+}
+
+.newsletter input {
+    padding: 15px;
+    width: 250px;
+    border: 1px solid black;
+}
+
+.newsletter button {
+    padding: 15px 20px;
+    background: black;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.newsletter button:hover {
+    background: #d71932;
+}
+
+/* FOOTER */
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+}
+
+footer p {
+    margin-top: 15px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa;
+}
+
+/* ANIMATION */
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 800px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-image img {
+        height: 400px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+function subscribe(event) {
+    event.preventDefault();
+
+    document.getElementById("message").textContent =
+        "Welcome to the Krystal inner circle!";
+
+    event.target.reset();
+}
+
+// Scroll reveal animation
+const revealObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+});
+
+document.querySelectorAll(".card, .intro, .quote").forEach(item => {
+    item.style.opacity = "0";
+    item.style.transform = "translateY(30px)";
+    item.style.transition = "all 0.8s ease";
+    revealObserver.observe(item);
+});
